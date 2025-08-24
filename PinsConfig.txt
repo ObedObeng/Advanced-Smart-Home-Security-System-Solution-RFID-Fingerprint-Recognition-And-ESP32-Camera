@@ -1,0 +1,7 @@
+Device 		nodemcu		 Arduino
+
+Servo		D6		5
+Buzzer		D8		7
+green		D4		8
+yellow		D3		6
+Red		D0		3
